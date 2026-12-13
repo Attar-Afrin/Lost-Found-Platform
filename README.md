@@ -58,6 +58,13 @@ The following CRUD operations were tested using Postman:
 - POST – Create item records
 - PUT – Update item records
 - DELETE – Delete item records
+## AI-Assisted Development – Code0
+
+- Used Code0 AI Development to support the application development process.
+- Leveraged AI assistance for development guidance and problem-solving.
+- Used AI-assisted suggestions to improve code implementation.
+- Reviewed and tested the generated suggestions during development.
+- Gained practical experience combining AI-assisted development with full-stack technologies.
 
 ## Learning Outcomes
 
