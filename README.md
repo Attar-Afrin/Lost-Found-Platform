@@ -58,13 +58,22 @@ The following CRUD operations were tested using Postman:
 - POST – Create item records
 - PUT – Update item records
 - DELETE – Delete item records
-## AI-Assisted Development – Code0
 
-- Used Code0 AI Development to support the application development process.
-- Leveraged AI assistance for development guidance and problem-solving.
-- Used AI-assisted suggestions to improve code implementation.
-- Reviewed and tested the generated suggestions during development.
-- Gained practical experience combining AI-assisted development with full-stack technologies.
+### **AI Development Experience – Code0**:
+
+- Used Code0 AI Development as an AI-assisted tool while building the findIT – Lost and Found Platform.
+- Obtained development guidance and understood different implementation approaches.
+- Used AI assistance to improve code structure and troubleshoot development issues.
+- Reviewed and tested AI-generated suggestions before integrating suitable solutions.
+- Made necessary modifications to AI-generated suggestions to meet project requirements.
+- Gained practical experience using AI tools to improve development productivity and problem-solving skills.
+
+## Specific Tasks Performed Using Code0:
+- **UI Development Assistance:** Used AI guidance to develop and refine the React frontend components and user interface.
+- **Backend Development:** Took assistance in understanding and implementing Node.js and Express.js REST API functionality.
+- **Database Integration:** Used AI guidance to understand MongoDB Atlas connectivity and Mongoose model implementation.
+- **CRUD Operations:** Took assistance in implementing and troubleshooting Create, Read, Update, and Delete functionality.
+- **Debugging and Problem-Solving:** Used AI suggestions to identify errors, understand solutions, and improve application functionality.
 
 ## Learning Outcomes
 
