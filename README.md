@@ -15,17 +15,19 @@ findIT is a full-stack Lost and Found web application developed using React.js, 
 - API Testing: Postman
 
 ## Project Structure
+
+## Project Structure
+
+```text
 FindIT/
 │
 ├── client/
-│   ├── public/
 │   ├── src/
 │   │   ├── assets/
 │   │   ├── App.jsx
 │   │   ├── main.jsx
 │   │   └── index.css
-│   ├── package.json
-│   └── README.md
+│   └── package.json
 │
 ├── server/
 │   ├── models/
@@ -43,6 +45,9 @@ FindIT/
 │
 ├── .gitignore
 └── README.md
+```
+
+
 
 ## Installation and Setup
 
