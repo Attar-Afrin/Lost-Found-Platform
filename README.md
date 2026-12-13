@@ -1,6 +1,6 @@
 ﻿# findIT – Lost and Found Platform
 
-A full-stack web application that allows users to add, view, update, and delete lost and found item records.
+findIT is a full-stack Lost and Found web application developed using React.js, Node.js, Express.js, and MongoDB Atlas. It enables users to add, view, update, and delete lost and found item records through a user-friendly interface. The project demonstrates REST API development, database integration, CRUD operations, and AI-assisted development using Code0.
 
 ## Features
 - Add new item records
