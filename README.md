@@ -145,9 +145,9 @@ The corresponding operations were also tested through the frontend interface.
 Add your frontend screenshots to `docs/screenshots/frontend/`.
 
 
-![Home Page](C:\Users\attar\OneDrive\Desktop\FindIT\screenshot\body.png)
+![Home Page](screenshot\body.png)
 
-![Items List](docs/screenshots/frontend/items-list.png)
+![Items List]()
 
 ![Add Item](docs/screenshots/frontend/add-item.png)
 
