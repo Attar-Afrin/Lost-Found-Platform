@@ -144,7 +144,8 @@ The corresponding operations were also tested through the frontend interface.
 
 Add your frontend screenshots to `docs/screenshots/frontend/`.
 
-![Home Page](docs/screenshots/frontend/home-page.png)
+
+![Home Page](C:\Users\attar\OneDrive\Desktop\FindIT\screenshot\body.png)
 
 ![Items List](docs/screenshots/frontend/items-list.png)
 
