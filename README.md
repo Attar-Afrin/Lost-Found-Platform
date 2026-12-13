@@ -158,7 +158,6 @@ Add your MongoDB screenshots to `docs/screenshots/mongodb/`.
 ![MongoDB Database](screenshot/mongodb.png)
 
 
-
 ## Learning Outcomes
 
 - Developed a full-stack web application.
