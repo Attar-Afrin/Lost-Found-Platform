@@ -155,9 +155,9 @@ Add your frontend screenshots to `docs/screenshots/frontend/`.
 
 Add your MongoDB screenshots to `docs/screenshots/mongodb/`.
 
-![MongoDB Database](docs/screenshots/mongodb/database.png)
+![MongoDB Database](screenshot/mongodb.png)
 
-![MongoDB Collection](docs/screenshots/mongodb/items-collection.png)
+
 
 ## Learning Outcomes
 
